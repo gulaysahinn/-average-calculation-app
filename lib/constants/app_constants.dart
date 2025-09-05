@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class Sabitler {
-  static const MaterialColor anaRenk = Colors.pink;
+  static const MaterialColor anaRenk = Colors.purple;
 
   static const String baslikText = 'Ortalama Hesapla';
 
@@ -12,7 +12,7 @@ class Sabitler {
   static BorderRadius borderRadius = BorderRadius.all(Radius.circular(16));
 
   static final TextStyle ortalamaGosterBodyStyle = GoogleFonts.quicksand(
-      fontSize: 16, fontWeight: FontWeight.w600, color: anaRenk);
+      fontSize: 18, fontWeight: FontWeight.w600, color: anaRenk);
 
   static final TextStyle ortalamaStyle = GoogleFonts.quicksand(
       fontSize: 55, fontWeight: FontWeight.w800, color: anaRenk);
