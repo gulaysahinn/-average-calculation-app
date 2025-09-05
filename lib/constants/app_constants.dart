@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 class Sabitler {
-  static const MaterialColor anaRenk = Colors.purple;
+  static const MaterialColor anaRenk = Colors.pink;
 
   static const String baslikText = 'Ortalama Hesapla';
 
