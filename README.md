@@ -5,7 +5,7 @@ Bu uygulama, seçilen harf notu ve ders kredisi bilgileri kullanılarak ortalama
 
 ## Getting Started
 
-<img width="1080" height="2220" alt="Screenshot_1757090159" src="https://github.com/user-attachments/assets/f1ee6662-759a-4a22-ad7f-1a4897f5b242" />
+<img width="600" height="800" alt="Screenshot_1757090159" src="https://github.com/user-attachments/assets/f1ee6662-759a-4a22-ad7f-1a4897f5b242" />
 
 
 
